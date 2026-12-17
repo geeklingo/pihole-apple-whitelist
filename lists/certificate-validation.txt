@@ -1,0 +1,15 @@
+# Pi-hole whitelist: Apple hosts (Certificate validation)
+# Source: https://support.apple.com/en-us/101555
+# Retrieved: 2026-12-18
+#
+# Wildcard domains from the source (e.g. *.push.apple.com) are listed as
+# bare domains (push.apple.com); Pi-hole also whitelists their subdomains.
+certs.apple.com
+crl.apple.com
+crl3.digicert.com
+crl4.digicert.com
+ocsp.apple.com
+ocsp.digicert.cn
+ocsp.digicert.com
+ocsp2.apple.com
+valid.apple.com

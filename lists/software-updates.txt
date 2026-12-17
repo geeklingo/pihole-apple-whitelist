@@ -1,0 +1,27 @@
+# Pi-hole whitelist: Apple hosts (Software updates)
+# Source: https://support.apple.com/en-us/101555
+# Retrieved: 2026-12-18
+#
+# Wildcard domains from the source (e.g. *.push.apple.com) are listed as
+# bare domains (push.apple.com); Pi-hole also whitelists their subdomains.
+appldnld.apple.com
+configuration.apple.com
+gdmf.apple.com
+gg.apple.com
+gs.apple.com
+ig.apple.com
+mesu.apple.com
+oscdn.apple.com
+osrecovery.apple.com
+skl.apple.com
+swcdn.apple.com
+swdist.apple.com
+swdownload.apple.com
+swscan.apple.com
+updates-http.cdn-apple.com
+updates.cdn-apple.com
+xp.apple.com
+gdmf-ados.apple.com
+gsra.apple.com
+wkms-public.apple.com
+fcs-keys-pub-prod.cdn-apple.com

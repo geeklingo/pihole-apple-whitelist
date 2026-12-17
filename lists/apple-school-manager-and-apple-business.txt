@@ -1,0 +1,21 @@
+# Pi-hole whitelist: Apple hosts (Apple School Manager and Apple Business)
+# Source: https://support.apple.com/en-us/101555
+# Retrieved: 2026-12-18
+#
+# Wildcard domains from the source (e.g. *.push.apple.com) are listed as
+# bare domains (push.apple.com); Pi-hole also whitelists their subdomains.
+business.apple.com
+school.apple.com
+appleid.cdn-apple.com
+idmsa.apple.com
+itunes.apple.com
+mzstatic.com
+api.ent.apple.com
+api.edu.apple.com
+statici.icloud.com
+vertexsmb.com
+www.apple.com
+upload.appleschoolcontent.com
+api-business.apple.com
+api-school.apple.com
+ws-ee-maidsvc.icloud.com

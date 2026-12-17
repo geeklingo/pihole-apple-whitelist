@@ -1,0 +1,11 @@
+# Pi-hole whitelist: Apple hosts (Content caching)
+# Source: https://support.apple.com/en-us/101555
+# Retrieved: 2026-12-18
+#
+# Wildcard domains from the source (e.g. *.push.apple.com) are listed as
+# bare domains (push.apple.com); Pi-hole also whitelists their subdomains.
+lcdn-registration.apple.com
+suconfig.apple.com
+xp-cdn.apple.com
+lcdn-locator.apple.com
+serverstatus.apple.com

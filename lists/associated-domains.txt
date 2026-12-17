@@ -1,0 +1,8 @@
+# Pi-hole whitelist: Apple hosts (Associated Domains)
+# Source: https://support.apple.com/en-us/101555
+# Retrieved: 2026-12-18
+#
+# Wildcard domains from the source (e.g. *.push.apple.com) are listed as
+# bare domains (push.apple.com); Pi-hole also whitelists their subdomains.
+app-site-association.cdn-apple.com
+app-site-association.networking.apple

@@ -1,0 +1,21 @@
+# Pi-hole whitelist: Apple hosts (Apps and additional content)
+# Source: https://support.apple.com/en-us/101555
+# Retrieved: 2026-12-18
+#
+# Wildcard domains from the source (e.g. *.push.apple.com) are listed as
+# bare domains (push.apple.com); Pi-hole also whitelists their subdomains.
+itunes.apple.com
+apps.apple.com
+mzstatic.com
+ppq.apple.com
+api.apple-cloudkit.com
+appattest.apple.com
+apps-marketplace.apple.com
+token.safebrowsing.apple
+audiocontentdownload.apple.com
+devimages-cdn.apple.com
+download.developer.apple.com
+playground-assets-cdn.apple.com
+playground-cdn.apple.com
+sylvan.apple.com
+gateway.icloud.com
